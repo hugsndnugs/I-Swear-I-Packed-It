@@ -4,6 +4,20 @@ import type { ShipProfile } from './shipTypes'
 
 export const shipsGenerated: ShipProfile[] = [
   {
+    "id": "aegs-avenger-stalker-display",
+    "name": "Avenger Stalker",
+    "roles": [
+      "combat"
+    ],
+    "storageBehavior": "local",
+    "manufacturer": "Aegis Dynamics",
+    "size": "small",
+    "status": "flight-ready",
+    "crewMin": 1,
+    "crewMax": 1,
+    "cargoScu": 0
+  },
+  {
     "id": "aegs-avenger-stalker",
     "name": "Avenger Stalker",
     "roles": [
@@ -523,7 +537,7 @@ export const shipsGenerated: ShipProfile[] = [
     "cargoScu": 4
   },
   {
-    "id": "anvl-carrack",
+    "id": "anvl-carrack-bis2950",
     "name": "Carrack",
     "roles": [
       "multi-crew"
@@ -537,7 +551,7 @@ export const shipsGenerated: ShipProfile[] = [
     "cargoScu": 456
   },
   {
-    "id": "anvl-carrack-bis2950",
+    "id": "anvl-carrack",
     "name": "Carrack",
     "roles": [
       "multi-crew"
@@ -632,21 +646,6 @@ export const shipsGenerated: ShipProfile[] = [
     "status": "flight-ready",
     "crewMin": 1,
     "crewMax": 1,
-    "cargoScu": 0
-  },
-  {
-    "id": "anvl-hornet-f7cm-heartseeker",
-    "name": "F7C-M Hornet Heartseeker Mk I",
-    "roles": [
-      "combat",
-      "multi-crew"
-    ],
-    "storageBehavior": "local",
-    "manufacturer": "Anvil Aerospace",
-    "size": "small",
-    "status": "flight-ready",
-    "crewMin": 2,
-    "crewMax": 2,
     "cargoScu": 0
   }
 ]
