@@ -159,36 +159,6 @@ export const shipsGenerated: ShipProfile[] = [
     "cargoScu": 64
   },
   {
-    "id": "aegs-hammerhead",
-    "name": "Hammerhead",
-    "roles": [
-      "combat",
-      "multi-crew"
-    ],
-    "storageBehavior": "both",
-    "manufacturer": "Aegis Dynamics",
-    "size": "large",
-    "status": "flight-ready",
-    "crewMin": 9,
-    "crewMax": 11,
-    "cargoScu": 40
-  },
-  {
-    "id": "aegs-hammerhead-showdown",
-    "name": "Hammerhead 2949 Best In Show Edition",
-    "roles": [
-      "combat",
-      "multi-crew"
-    ],
-    "storageBehavior": "both",
-    "manufacturer": "Aegis Dynamics",
-    "size": "large",
-    "status": "flight-ready",
-    "crewMin": 9,
-    "crewMax": 11,
-    "cargoScu": 0
-  },
-  {
     "id": "aegs-idris-m",
     "name": "Idris-M",
     "roles": [
@@ -646,6 +616,36 @@ export const shipsGenerated: ShipProfile[] = [
     "status": "flight-ready",
     "crewMin": 1,
     "crewMax": 1,
+    "cargoScu": 0
+  },
+  {
+    "id": "anvl-hornet-f7cm-heartseeker",
+    "name": "F7C-M Hornet Heartseeker Mk I",
+    "roles": [
+      "combat",
+      "multi-crew"
+    ],
+    "storageBehavior": "local",
+    "manufacturer": "Anvil Aerospace",
+    "size": "small",
+    "status": "flight-ready",
+    "crewMin": 2,
+    "crewMax": 2,
+    "cargoScu": 0
+  },
+  {
+    "id": "anvl-hornet-f7cm-mk2-heartseeker",
+    "name": "F7C-M Hornet Heartseeker Mk II",
+    "roles": [
+      "combat",
+      "multi-crew"
+    ],
+    "storageBehavior": "local",
+    "manufacturer": "Anvil Aerospace",
+    "size": "small",
+    "status": "flight-ready",
+    "crewMin": 2,
+    "crewMax": 2,
     "cargoScu": 0
   }
 ]
