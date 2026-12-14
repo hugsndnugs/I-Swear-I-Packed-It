@@ -170,7 +170,7 @@ export const shipsGenerated: ShipProfile[] = [
     "size": "capital",
     "status": "flight-ready",
     "crewMin": 28,
-    "crewMax": 22,
+    "crewMax": 21,
     "cargoScu": 1326
   },
   {
